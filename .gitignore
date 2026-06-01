@@ -1,0 +1,19 @@
+# Dependencies & build (zendo app)
+zendo/node_modules/
+zendo/dist/
+
+# Rust / Tauri
+zendo/src-tauri/target/
+
+# Local env
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Cursor local (optional — keep rules in repo if you want)
+# .cursor/
