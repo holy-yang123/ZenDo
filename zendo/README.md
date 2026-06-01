@@ -2,6 +2,10 @@
 
 Local-first desktop task board built with **Tauri v2**, **Vue 3**, **TypeScript**, and **Tailwind CSS**.
 
+## 下载使用（Windows）
+
+只想安装使用、不改代码？请到仓库 [Releases](https://github.com/holy-yang123/ZenDo/releases) 下载最新安装包。数据保存在本机，卸载前请注意备份。
+
 ## Development
 
 ```bash
